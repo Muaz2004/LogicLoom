@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Muaz2004/LogicLoom/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/Muaz2004/LogicLoom/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Muaz2004/LogicLoom/tree/master/0031-next-permutation) |
 | [0202-happy-number](https://github.com/Muaz2004/DSA-Problem-Solutions/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Muaz2004/DSA-Problem-Solutions/tree/master/0283-move-zeroes) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Muaz2004/LogicLoom/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/Muaz2004/LogicLoom/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Muaz2004/LogicLoom/tree/master/0031-next-permutation) |
 | [0037-sudoku-solver](https://github.com/Muaz2004/LogicLoom/tree/master/0037-sudoku-solver) |
 | [0047-permutations-ii](https://github.com/Muaz2004/DSA-Problem-Solutions/tree/master/0047-permutations-ii) |
@@ -49,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Muaz2004/LogicLoom/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/Muaz2004/LogicLoom/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/Muaz2004/DSA-Problem-Solutions/tree/master/0047-permutations-ii) |
 | [0147-insertion-sort-list](https://github.com/Muaz2004/LogicLoom/tree/master/0147-insertion-sort-list) |
 | [0242-valid-anagram](https://github.com/Muaz2004/DSA-Problem-Solutions/tree/master/0242-valid-anagram) |
