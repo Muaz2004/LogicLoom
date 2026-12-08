@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/Muaz2004/LogicLoom/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/Muaz2004/LogicLoom/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/Muaz2004/DSA-Problem-Solutions/tree/master/0064-minimum-path-sum) |
+| [0090-subsets-ii](https://github.com/Muaz2004/LogicLoom/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Muaz2004/DSA-Problem-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Muaz2004/DSA-Problem-Solutions/tree/master/0118-pascals-triangle) |
 | [0283-move-zeroes](https://github.com/Muaz2004/DSA-Problem-Solutions/tree/master/0283-move-zeroes) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/Muaz2004/LogicLoom/tree/master/0089-gray-code) |
+| [0090-subsets-ii](https://github.com/Muaz2004/LogicLoom/tree/master/0090-subsets-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Muaz2004/DSA-Problem-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/Muaz2004/DSA-Problem-Solutions/tree/master/0338-counting-bits) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Muaz2004/DSA-Problem-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/Muaz2004/LogicLoom/tree/master/0037-sudoku-solver) |
 | [0047-permutations-ii](https://github.com/Muaz2004/DSA-Problem-Solutions/tree/master/0047-permutations-ii) |
 | [0089-gray-code](https://github.com/Muaz2004/LogicLoom/tree/master/0089-gray-code) |
+| [0090-subsets-ii](https://github.com/Muaz2004/LogicLoom/tree/master/0090-subsets-ii) |
 ## Greedy
 |  |
 | ------- |
