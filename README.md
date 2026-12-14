@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Muaz2004/LogicLoom/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Muaz2004/LogicLoom/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Muaz2004/LogicLoom/tree/master/0031-next-permutation) |
+| [0061-rotate-list](https://github.com/Muaz2004/LogicLoom/tree/master/0061-rotate-list) |
 | [0202-happy-number](https://github.com/Muaz2004/DSA-Problem-Solutions/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Muaz2004/DSA-Problem-Solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Muaz2004/DSA-Problem-Solutions/tree/master/0287-find-the-duplicate-number) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0061-rotate-list](https://github.com/Muaz2004/LogicLoom/tree/master/0061-rotate-list) |
 | [0147-insertion-sort-list](https://github.com/Muaz2004/LogicLoom/tree/master/0147-insertion-sort-list) |
 ## Recursion
 |  |
